@@ -65,3 +65,7 @@ The finished package appears in `dist\`.
 - [FH2VR](https://github.com/Refilewski/FH2VR) by Refilewski, for the menu detection approach (MIT)
 
 Licence notices are in `package/LICENSES`.
+
+## Licence
+
+The code in this repository is under the [MIT licence](LICENSE). The libraries in `third_party/` keep their own licences.
