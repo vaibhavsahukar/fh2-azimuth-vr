@@ -1,0 +1,7 @@
+tmp/
+dist/
+logs/
+*.pdb
+*.obj
+launcher.ini
+__pycache__/

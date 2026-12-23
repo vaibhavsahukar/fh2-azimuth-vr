@@ -1,0 +1,23 @@
+#include <winver.h>
+#ifdef EXE
+1 24 "fh2vr.manifest"
+#define KIND VFT_APP
+#define FNAME "FH2VR.exe"
+#define DESC "FH2VR launcher"
+#else
+#define KIND VFT_DLL
+#define FNAME "FH2VR.dll"
+#define DESC "FH2VR - VR for Forza Horizon 2 in Azimuth"
+#endif
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE KIND
+{ BLOCK "StringFileInfo" { BLOCK "040904b0" {
+  VALUE "FileDescription", DESC
+  VALUE "FileVersion", "1.0"
+  VALUE "ProductName", "FH2VR (unofficial mod)"
+  VALUE "ProductVersion", "1.0"
+  VALUE "OriginalFilename", FNAME } }
+  BLOCK "VarFileInfo" { VALUE "Translation", 0x409, 1200 } }
